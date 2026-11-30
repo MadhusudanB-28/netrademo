@@ -96,6 +96,44 @@ button:hover {
     background: #1765c3;
 }
 
+.all{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    background-color: #08111f;
+    margin: 20px;
+}
+.card{
+    margin: 10px;
+    background-color: #111f34;
+    border: 1px solid #2a4262;
+    border-radius: 10px;
+    padding: 20px;
+    transition: 0.2s;
+}
+
+.card h2{
+    color: #54a5ff;
+    font-size: 29px;
+    margin: 14px 0 8px;
+}
+
+.card:hover{
+    border-color:#438cff;
+    transform: translateY(-3px);
+}
+
+.card span{
+    color: #91a8c5;
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.card p{
+    color: #91a8c5;
+    font-size: 12px;
+}
+
 
 
 
