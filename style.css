@@ -284,3 +284,7 @@ tbody td:nth-child(3) {
     font-size: 12px;
     margin-top: 12px;
 }
+.pic{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
